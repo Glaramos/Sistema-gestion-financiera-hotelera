@@ -1,5 +1,9 @@
 # 🏨 Sistema de Gestión Financiera — Hotel Selva Norte
 
+## Vista previa del dashboard
+
+![Demostración del Sistema de Gestión Financiera Hotelera](hotelFinanciero.gif)
+
 Dashboard web interactivo que desarrollé para la gestión, el control y el análisis financiero de un establecimiento hotelero.
 
 En este proyecto integré información administrativa y financiera proveniente de diferentes registros, transformándola en indicadores, gráficos y reportes que facilitan el seguimiento de los movimientos económicos y la toma de decisiones.
